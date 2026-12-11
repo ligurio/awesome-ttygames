@@ -1525,6 +1525,11 @@
   info: is a clone of the slider puzzle game in a boot sector.
   # shot: https://raw.githubusercontent.com/XlogicX/BootSlide/master/15slider.png
 
+- name: SnakTUI
+  url: https://github.com/Mark44928/SnakTUI
+  info: is a neon Snake game in Python + Textual for Termux and Linux, with daily challenges, ghost racing, achievements and leaderboards.
+  wikipedia: https://en.wikipedia.org/wiki/Snake_(video_game_genre)
+
 - name: snake
   url: https://man.openbsd.org/snake.6
   info: |
@@ -1582,6 +1587,12 @@
   # screencast: https://ish.works/bootsector/sokoban_v1.0.gif
   wikipedia: https://en.wikipedia.org/wiki/Sokoban
   screencast: https://asciinema.org/a/487049
+
+- name: Solvamath
+  url: https://github.com/Mark44928/Solvamath
+  info: |
+    is a terminal math puzzle game in Python + Textual for Termux and Linux:
+    equations, sequences, primes, operators and Make-24 puzzles.
 
 - name: solVItaire
   url: https://gir.st/sol.html
