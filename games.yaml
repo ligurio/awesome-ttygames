@@ -623,6 +623,11 @@
   url: https://github.com/smmspiers/FloodIt
   info: Simple game in terminal to flood a grid of colours to one colour.
   wikipedia: https://en.wikipedia.org/wiki/7_Colors
+- name: flap
+  url: https://github.com/KartikJain14/flap
+  info: is a Flappy Bird-style game played over SSH, with a leaderboard.
+  play: ssh flap.jkartik.in
+
 - name: flying-robots
   url: https://github.com/bunburya/flying-robots
   info: is based on the BSD robots game, but with a third dimension of movement.
