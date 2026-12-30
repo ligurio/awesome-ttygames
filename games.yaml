@@ -624,7 +624,7 @@
   info: Simple game in terminal to flood a grid of colours to one colour.
   wikipedia: https://en.wikipedia.org/wiki/7_Colors
 - name: flap
-  url: https://github.com/KartikJain14/flap
+  url: https://jkartik.in/projects/flap/
   info: is a Flappy Bird-style game played over SSH, with a leaderboard.
   play: ssh flap.jkartik.in
 
